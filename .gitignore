@@ -1,0 +1,5 @@
+node_modules/
+.env
+admin-chats.json
+state.json
+*.log
